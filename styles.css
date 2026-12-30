@@ -20,3 +20,9 @@ theame-dark footer{
     background-color: #333;
     color: white;
 }
+theme-dark p{
+    color: white;
+}
+theme-dark body{
+    background-color: #121212;
+}
