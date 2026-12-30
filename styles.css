@@ -13,3 +13,6 @@ p{
 h1{
     color: blue;
 }
+theme-dark h1{
+    color: white;
+}
